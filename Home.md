@@ -10,7 +10,7 @@ public Abstract(int v){
     this.v=v;
 }
 public void salary(){
-    System.out.print("hgdjsghd");
+    System.out.print("Pakistan");
 }
 }
 package learnjava.abc;
@@ -26,7 +26,7 @@ public class Clerk extends Abstract{
     }
     @Override
     public void salary(){
-        System.out.print("shajskj");
+        System.out.print("WELCOME");
     }
     public static void main(String[] args){
         Abstract obj=new Abstract(3){};
